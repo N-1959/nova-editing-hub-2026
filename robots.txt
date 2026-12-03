@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://nova-editing-hub-2026.vercel.app/sitemap.xml

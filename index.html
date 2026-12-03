@@ -1,0 +1,493 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="ZFBE5nMID3U9wE-YHce1bXIPVjYZk33XNzdim-D77o0" />
+
+</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#05030b">
+
+    <title>NOVA | Editing Hub</title>
+
+    <meta name="description"
+          content="NOVA Editing Hub - Premium clips, creative resources and a better editing workflow.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@1,600;1,700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND EFFECTS -->
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <a class="brand" href="index.html" aria-label="NOVA Home">
+            <span class="brand-mark">♛</span>
+
+            <span class="brand-name">
+                NOVA
+                <small>EDITING HUB</small>
+            </span>
+        </a>
+
+        <!-- MOBILE MENU -->
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <!-- NAVIGATION -->
+
+        <nav class="main-nav" id="mainNav">
+
+            <a class="nav-link active"
+               href="home-content.html"
+               target="novaContent">
+                ⌂ <span>Home</span>
+            </a>
+
+            <a class="nav-link"
+               href="clips.html"
+               target="novaContent">
+                ▣ <span>4K Clips</span> <b>⌄</b>
+            </a>
+
+            <a class="nav-link"
+               href="resources.html"
+               target="novaContent">
+                ◈ <span>Editing Resources</span> <b>⌄</b>
+            </a>
+
+            <a class="nav-link"
+               href="tutorials.html"
+               target="novaContent">
+                ▶ <span>Tutorials</span> <b>⌄</b>
+            </a>
+
+            <a class="nav-link"
+               href="community.html"
+               target="novaContent">
+                ♟ <span>Community</span> <b>⌄</b>
+            </a>
+
+            <a class="nav-link"
+               href="support.html"
+               target="novaContent">
+                ◉ <span>Support</span>
+            </a>
+
+        </nav>
+
+        <!-- HEADER ACTIONS -->
+
+        <div class="header-actions">
+
+            <button class="search-button"
+                    id="searchToggle"
+                    aria-label="Search">
+                ⌕
+            </button>
+
+            <span class="header-divider"></span>
+
+            <button class="outline-button" data-modal="login">
+                ♟ &nbsp; Login
+            </button>
+
+            <button class="solid-button" data-modal="register">
+                ♟ &nbsp; Register
+            </button>
+
+        </div>
+
+        <!-- SEARCH PANEL -->
+
+        <div class="search-panel" id="searchPanel">
+
+            <input
+                id="siteSearch"
+                type="search"
+                placeholder="Search clips, presets, tutorials..."
+            >
+
+            <span>Press Enter to search</span>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-image"></div>
+            <div class="hero-shade"></div>
+
+            <div class="hero-copy">
+
+                <div class="eyebrow">
+                    <span></span>
+                    THE FUTURE OF VIDEO EDITING
+                    <span></span>
+                </div>
+
+                <h1>NOVA</h1>
+
+                <h2>
+                    PREMIUM CLIPS. CREATIVE RESOURCES.
+                    <br>
+                    <em>BETTER EDITING WORKFLOW.</em>
+                </h2>
+
+                <p>
+                    Download 4K clips, get top-tier editing resources,
+                    <br class="desktop-break">
+                    and take your edits to the next level with NOVA.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="clips.html" class="cta-primary">
+                        <span>⇩</span>
+                        Explore 4K Clips
+                    </a>
+
+                    <button class="cta-secondary" id="trailerButton">
+                        <span>▶</span>
+                        Watch Trailer
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="hero-script">
+                Edit <i>•</i> Create <i>•</i> Inspire
+            </div>
+
+            <div class="hero-corner"></div>
+
+        </section>
+
+        <!-- FEATURE CARDS -->
+
+        <section class="features" aria-label="NOVA Features">
+
+            <a href="clips.html" class="feature-card">
+                <span class="feature-icon icon-4k">4K</span>
+                <span>
+                    <strong>4K Clips Library</strong>
+                    <small>High-quality clips</small>
+                </span>
+            </a>
+
+            <a href="resources.html" class="feature-card">
+                <span class="feature-icon lightning">ϟ</span>
+                <span>
+                    <strong>Topaz Resources</strong>
+                    <small>Enhance your edits</small>
+                </span>
+            </a>
+
+            <a href="resources.html" class="feature-card">
+                <span class="feature-icon ae">AE</span>
+                <span>
+                    <strong>Editing Presets</strong>
+                    <small>Premium effects</small>
+                </span>
+            </a>
+
+            <a href="tutorials.html" class="feature-card">
+                <span class="feature-icon play-icon">▶</span>
+                <span>
+                    <strong>Tutorials</strong>
+                    <small>Learn &amp; improve</small>
+                </span>
+            </a>
+
+            <a href="community.html" class="feature-card">
+                <span class="feature-icon people">♟♟</span>
+                <span>
+                    <strong>Active Community</strong>
+                    <small>Share &amp; grow</small>
+                </span>
+            </a>
+
+            <a href="support.html" class="feature-card">
+                <span class="feature-icon shield">✓</span>
+                <span>
+                    <strong>Trusted &amp; Safe</strong>
+                    <small>100% secure</small>
+                </span>
+            </a>
+
+        </section>
+
+        <div style="height:88px;"></div>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <a class="footer-brand" href="index.html">
+            <span>♛</span> NOVA
+        </a>
+
+        <p class="footer-tagline">
+            More Than Editing... It's a Lifestyle.
+        </p>
+
+        <div class="socials" aria-label="Social media links">
+
+            <a href="#" aria-label="TikTok">♪</a>
+            <a href="#" aria-label="YouTube">▶</a>
+
+            <a href="https://discord.gg/uMDGEeBpD"
+               aria-label="Discord">◉</a>
+
+            <a href="#" aria-label="Telegram">➤</a>
+            <a href="#" aria-label="Instagram">◎</a>
+
+        </div>
+
+        <div class="discord-block">
+
+            <span class="discord-icon">◉</span>
+
+            <span>
+                Join Our Discord Server
+                <strong>https://discord.gg/uMDGEeBpD</strong>
+            </span>
+
+        </div>
+
+        <a class="join-button"
+           href="https://discord.gg/uMDGEeBpD"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Join Now <span>→</span>
+
+        </a>
+
+    </footer>
+
+    <!-- NOVA DOOMSDAY TRAILER -->
+
+    <div class="trailer-backdrop" id="trailerBackdrop" hidden>
+
+        <div class="trailer-modal"
+             role="dialog"
+             aria-modal="true"
+             aria-label="Avengers Doomsday Trailer">
+
+            <button class="trailer-close"
+                    id="trailerClose"
+                    aria-label="Close trailer">
+                ×
+            </button>
+
+            <div class="trailer-heading">
+                <span>NOVA FEATURED TRAILER</span>
+                <h2>AVENGERS: DOOMSDAY</h2>
+            </div>
+
+            <div class="trailer-video-container">
+
+                <video id="novaTrailer"
+                       controls
+                       playsinline
+                       preload="metadata">
+
+                    <source src="videos/avengers-trailer.mp4"
+                            type="video/mp4">
+
+                    Your browser does not support video playback.
+
+                </video>
+
+            </div>
+
+            <p>FEATURED ON NOVA EDITING HUB</p>
+
+        </div>
+
+    </div>
+
+    <!-- NOVA LOGIN / REGISTER MODAL -->
+
+    <div class="modal-backdrop" id="modalBackdrop" hidden>
+
+        <div class="modal auth-modal"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="modalTitle">
+
+            <button class="modal-close"
+                    id="modalClose"
+                    type="button"
+                    aria-label="Close">
+                ×
+            </button>
+
+            <div class="modal-mark">♛</div>
+
+            <h2 id="modalTitle">JOIN NOVA</h2>
+
+            <p id="authMessage">
+                Create your NOVA member account.
+            </p>
+
+            <!-- REGISTRATION FORM -->
+
+            <form id="registerForm" class="auth-form">
+
+                <label for="registerUsername">Username</label>
+
+                <input id="registerUsername"
+                       type="text"
+                       minlength="3"
+                       maxlength="24"
+                       autocomplete="username"
+                       placeholder="Choose a username"
+                       required>
+
+                <label for="registerEmail">Email address</label>
+
+                <input id="registerEmail"
+                       type="email"
+                       autocomplete="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="registerPassword">Password</label>
+
+                <input id="registerPassword"
+                       type="password"
+                       minlength="8"
+                       autocomplete="new-password"
+                       placeholder="At least 8 characters"
+                       required>
+
+                <label for="confirmPassword">Confirm password</label>
+
+                <input id="confirmPassword"
+                       type="password"
+                       minlength="8"
+                       autocomplete="new-password"
+                       placeholder="Enter your password again"
+                       required>
+
+                <label class="auth-show-password">
+                    <input type="checkbox" id="showRegisterPassword">
+                    Show passwords
+                </label>
+
+                <button class="solid-button auth-submit"
+                        type="submit"
+                        id="registerSubmit">
+                    Create Account
+                </button>
+
+                <p class="auth-switch">
+                    Already a member?
+                    <button type="button" id="showLogin">Login</button>
+                </p>
+
+            </form>
+
+            <!-- LOGIN FORM -->
+
+            <form id="loginForm" class="auth-form" hidden>
+
+                <label for="loginEmail">Email address</label>
+
+                <input id="loginEmail"
+                       type="email"
+                       autocomplete="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="loginPassword">Password</label>
+
+                <input id="loginPassword"
+                       type="password"
+                       autocomplete="current-password"
+                       placeholder="Enter your password"
+                       required>
+
+                <label class="auth-show-password">
+                    <input type="checkbox" id="showLoginPassword">
+                    Show password
+                </label>
+
+                <button class="solid-button auth-submit"
+                        type="submit"
+                        id="loginSubmit">
+                    Login
+                </button>
+
+                <p class="auth-switch">
+                    New to NOVA?
+                    <button type="button" id="showRegister">Create account</button>
+                </p>
+
+            </form>
+
+            <!-- ACCOUNT PANEL -->
+
+            <div id="accountPanel" hidden>
+
+                <p id="accountEmail"></p>
+
+                <button class="solid-button auth-submit"
+                        type="button"
+                        id="logoutButton">
+                    Logout
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="particles.js"></script>
+
+    <!-- SUPABASE LIBRARY MUST LOAD BEFORE script.js -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
