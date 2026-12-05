@@ -2,5 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://n-1959.github.io/nova-editing-hub-2026/sitemap.xml
-
+Sitemap: https://nova-editing-hub-2026.vercel.app/sitemap.xml
